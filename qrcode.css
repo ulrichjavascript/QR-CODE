@@ -10,10 +10,10 @@ body {
 
 header{
     height: 50px;
+    width: 100%;
     background: blue;
     display: flex;
-    align-items: center;
-    
+    align-items: center;  
 }
 
 .titre{
@@ -30,25 +30,27 @@ header{
 
 .global {
     display: flex;
-    justify-content:flex-start;
     width:100%;  
-    height: 170vh;
-    
+    height: 185vh;   
 }
 
 .aside{
-    background: lightgreen;
     width: 20%;
     padding: 10px;
     box-shadow: 0 4px 30px rgb(211, 208, 208);
 }
 
+.aside1{
+    text-transform: uppercase;
+    font-weight: bold;
+ }
+
 .generator{
     display: flex;
     flex-direction: column;
     align-items: center; 
-    width: 70%;
-    margin-top: 40px;
+    width: 80%;
+    margin-top: 40px;   
 }
 
 footer {
@@ -59,14 +61,13 @@ footer {
 
 .main1{
     display: flex;
-  
 }
+
 .frame{
-    margin-left: 100px;
     height: 350px;
     width: 300px;
     border: 2px solid lightgreen; 
-    box-shadow: 0 4px 30px rgb(161, 158, 158);
+    box-shadow: 0 4px 30px rgb(209, 207, 207);
 }
 
 .frame1, .frame2 {
@@ -81,40 +82,29 @@ footer {
     height: 120px;
     width: 70%;
     margin-top: 15px;
-    margin-left: 29px;
-      
-    
+    margin-left: 29px;  
  }
 
  .wrapper{
     height: 370px;
     width: 300px;
     border: 2px solid violet; 
-    box-shadow: 0 4px 30px rgb(161, 158, 158);
-    align-self: flex-start;
-    margin-left: 150px;
+    box-shadow: 0 4px 30px rgb(202, 199, 199);
  }
 
- .hight1{
+ .hight1,.hight{
     text-transform: uppercase;
     font-weight: bold;
     color: blue;
-    margin-right: 150px;
+    text-align: center;
  }
 
  .hight{
-    align-self: flex-start;
     text-transform: uppercase;
     font-weight: bold;
-    color: blue;
-    margin-left: 100px;
-    
+    color: blue;  
  }
 
- .aside1{
-    text-transform: uppercase;
-    font-weight: bold;
- }
 
  .fast {
     display: flex;
@@ -175,8 +165,46 @@ footer {
         font-size: 25px;
     }
 
+    .global {
+      display:block ;
+      width:100%;  
+    }
+
+    .generator{
+      width: 100%;
+    }
+
+   .aside{
+      width: 100%;
+    }
+
+    .aside1{
+      text-align: center;
+    }
 }
 
+@media screen and (max-width: 440px) {
+    header{
+      width: 100%;
+    }
+    
+    .global{
+      height: 170vh;
+    }
+
+    .generator{  
+      width: 100%;
+    }
+
+    footer {
+      display: block;
+      background: lightgrey;
+      height: 150px;
+      width: 100%;
+    }
+
+
+}
 
 
 
